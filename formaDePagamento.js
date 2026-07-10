@@ -1,5 +1,5 @@
 const valor_do_produto = 100;
-let pagamento = 4;
+let pagamento = 3;
 
 if (pagamento === 1) {
 
@@ -18,6 +18,7 @@ if (pagamento === 1) {
 } else if (pagamento === 3) {
 
     console.log('O preço não altera e não possui juros', valor_do_produto / 2, 'R$');
+    
 } else {
 
     let avista = valor_do_produto + (valor_do_produto * 0.10)
